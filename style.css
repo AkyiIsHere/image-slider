@@ -1,0 +1,150 @@
+*, *::before, *::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: darkolivegreen;
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+    font-size: 3rem;
+
+}
+
+.slide-container{
+    width: 80%;
+    height: 100%;
+    max-width: 420px;
+    /* max-height: 600px; */
+    margin: 5px auto;
+    
+    background: rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    
+    position: relative;
+}
+
+.slider{
+    width: 100%;
+    height: 100%;
+    
+    display: flex;
+    cursor: grab;
+    transition: transform .3s ease-out;
+}
+
+.slide{
+    width: 100%;
+    height: 100%;
+    padding: 50px;
+
+    flex: 0 0 auto;
+    transition: transform .3s ease-out;
+}
+
+.card{
+    width: 100%;    
+    height: 100%;
+    background-color: #fff;
+    
+    padding: 10px;
+    border-radius: 5px;
+    overflow-y: hidden;
+    
+    transform: translateX(0);
+    user-select: none;
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+    border-radius: 5px;
+    margin-bottom: 16px;
+}
+
+.card h2{
+    margin-bottom: 5px;
+}
+
+.grabbing {
+    cursor: grabbing;
+}
+
+.grabbing .slide{
+    transform: scale(0.9);
+}
+
+.dots-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    position: absolute;
+    left: 50%;
+    bottom: 3%;
+
+    transform: translateX(-50%);
+}
+
+.dot{
+    width: 10px;
+    height: 10px;
+    background: lightgrey;
+    border-radius: 50%;
+}
+
+.dot:hover{
+    cursor: pointer;
+    background: white;
+}
+
+.dot.active{
+    background: greenyellow;
+}
+
+.arrow-btn{
+    /* width: 20px; */
+    /* height: 20px; */
+    background: none;
+    border: none;
+
+    font-size: 1.8rem;
+    color: whitesmoke;
+
+    cursor: pointer;
+
+    position: absolute;
+    top: 50%;
+
+    transform: translateY(-50%);
+}
+
+.arrow-btn:hover{
+    color: greenyellow;
+}
+
+.arrow-btn.left-arrow{
+    left: .25em;
+}
+
+.arrow-btn.right-arrow{
+    right: .25em;
+}
+
+
+@media (max-width: 425px) {
+    .slide-container{
+        width: 100%;
+        padding: 30px;
+    }
+
+}
