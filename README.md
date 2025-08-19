@@ -5,6 +5,14 @@ Supports **mobile touch gestures**, **mouse drag**, **arrow button clicks**, and
 
 ---
 
+---
+<p align="center">
+  <a href="https://akyiishere.github.io/image-slider/" target="_blank">
+    <img src="https://img.shields.io/badge/See%20Demo-Click%20Here-brightgreen?style=for-the-badge" alt="Demo"/>
+  </a>
+</p>
+---
+
 ## 🚀 Features
 
 - ✅ Mobile **touch swipe** support  
